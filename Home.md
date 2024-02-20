@@ -21,6 +21,12 @@ Although initially analyzed, later deemed irrelevant due to the focus on COVID-1
 #### Instrumental variables: 
 None, as there is no manipulation of the independent variable was involved.
 
+## Statistical and Interpretations
+
+We conducted a chi-squared test to see if there was a connection between the content on cardboard signs and the gender of respondents. The test showed that there was no significant relationship between the two (p = 0.066), indicating that gender did not influence responses to the cardboard messages.
+
+After confirming that gender didn't influence responses to cardboard messages, we conducted tests to compare responses to different message types. A proportion test showed significant differences in response proportions among the message types (χ² = 24.025, p < 0.001). Pairwise comparisons revealed no significant difference between "High Five" and "High Five with an image" (p = 1), but both "High Five" versus "Air High Five" and "High Five with an image" versus "Air High Five" showed significant differences (p = 0.001 and p = 0.002 respectively). "Air High Five" received the highest proportion of responses (0.58) compared to other messages, indicating its significant impact on responses.
+
 ## Limitations and Future Directions
 
 Despite its valuable insights, our experiment has some limitations. 
