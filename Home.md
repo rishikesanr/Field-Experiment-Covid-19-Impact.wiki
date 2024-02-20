@@ -21,7 +21,7 @@ Although initially analyzed, later deemed irrelevant due to the focus on COVID-1
 #### Instrumental variables: 
 None, as there is no manipulation of the independent variable was involved.
 
-## Statistical and Interpretations
+## Statistical Tests and Interpretations
 
 We conducted a chi-squared test to see if there was a connection between the content on cardboard signs and the gender of respondents. The test showed that there was no significant relationship between the two (p = 0.066), indicating that gender did not influence responses to the cardboard messages.
 
